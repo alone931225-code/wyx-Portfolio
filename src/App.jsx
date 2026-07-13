@@ -65,12 +65,8 @@ function Home() {
     <div className="home-page">
       <Header />
       <main>
-        <section className="hero" aria-labelledby="hero-title">
+        <section className="hero">
           <p className="eyebrow">PORTFOLIO · 2026</p>
-          <h1 id="hero-title">
-            <span>让复杂的产品</span>
-            <span>变得清晰、自然。</span>
-          </h1>
           <div className="hero__footer">
             <p>王亚星，UI 设计师</p>
             <p>专注产品体验、视觉系统与动效表达</p>
