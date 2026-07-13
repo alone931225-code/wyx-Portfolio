@@ -1,0 +1,11 @@
+node_modules/
+dist/
+qa/
+.npm-cache/
+.wrangler/
+.DS_Store
+.env
+.env.*
+AGENTS.md
+design-qa.md
+
