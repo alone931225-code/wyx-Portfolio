@@ -4,7 +4,8 @@
 
 ## 在线访问
 
-https://wyx-portfolio.pages.dev/
+- 中国大陆友好节点：https://wmq931225-d2gqypxi5398ff8ac-1303184742.tcloudbaseapp.com/
+- Cloudflare Pages 备用节点：https://wyx-portfolio.pages.dev/
 
 ## 本地运行
 
@@ -19,4 +20,4 @@ npm run dev
 npm run build
 ```
 
-技术栈：React、Vite、Cloudflare Pages。
+技术栈：React、Vite、腾讯云 CloudBase、Cloudflare Pages。

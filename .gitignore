@@ -3,9 +3,10 @@ dist/
 qa/
 .npm-cache/
 .wrangler/
+.edgeone/
+.tef_dist/
 .DS_Store
 .env
 .env.*
 AGENTS.md
 design-qa.md
-
