@@ -354,6 +354,7 @@ img {
 }
 
 .detail-footer a {
+  margin-left: auto;
   padding: 10px 0;
   color: #aaa;
   font-size: 13px;

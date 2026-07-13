@@ -153,7 +153,6 @@ function DetailPage({ type }) {
       </main>
 
       <footer className="detail-footer">
-        <p>感谢浏览</p>
         <a href="#/">返回作品首页</a>
       </footer>
     </div>
